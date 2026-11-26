@@ -72,6 +72,7 @@
                 pnpmDeps = pkgs.pkgsBuildHost.fetchPnpmDeps {
                   inherit (finalAttrs) pname version src;
                   fetcherVersion = 2;
+                  pnpm = pkgs.pkgsBuildHost.pnpm_10; # Match the frontend's offline store format.
                   hash = nodeModulesHash;
                   sourceRoot = "${finalAttrs.src.name}/web";
                 };
@@ -174,6 +175,14 @@
                   BICHON_SYNC_CONCURRENCY = toString cfg.syncConcurrency;
                 }
               else
+                { }
+            )
+            // (
+              if cfg.cors.origins != null then
+                {
+                  BICHON_CORS_ORIGINS = cfg.cors.origins;
+                }
+              else 
                 { }
             );
           in
