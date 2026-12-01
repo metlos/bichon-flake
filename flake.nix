@@ -59,8 +59,8 @@
                 sourceRoot = "${finalAttrs.src.name}/web";
 
                 nativeBuildInputs = [
-                  pkgs.nodejs_22
-                  pkgs.pnpm_10
+                  pkgs.nodejs
+                  pkgs.pnpm
                   pkgs.pnpmConfigHook
                   pkgs.typescript
                 ];
@@ -71,8 +71,8 @@
                 # nodejs/pnpm under a crossSystem `pkgs`.
                 pnpmDeps = pkgs.pkgsBuildHost.fetchPnpmDeps {
                   inherit (finalAttrs) pname version src;
-                  fetcherVersion = 2;
-                  pnpm = pkgs.pkgsBuildHost.pnpm_10; # Match the frontend's offline store format.
+                  fetcherVersion = 3;
+                  pnpm = pkgs.pkgsBuildHost.pnpm; # Match the frontend's offline store format.
                   hash = nodeModulesHash;
                   sourceRoot = "${finalAttrs.src.name}/web";
                 };
