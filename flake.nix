@@ -12,7 +12,7 @@
       packageVersion = "0.3.7";
       repositoryRev = packageVersion;
       repositoryRevHash = "sha256-0uba/4NMh6ib//rgmYcUk+5qVzBg+yWMaVbCcoM+8jE="; # hash for bichon-x.y.z.drv
-      nodeModulesHash = "sha256-66fcn9dSozgcVl9pAOwmz1nqfsQgzcb4N+oJWEPe7gE="; # hash for bichon-frontend-x.y.z.drv
+      nodeModulesHash = "sha256-+vNuvRyM5gbGjGedOvqESTZYO0gYgRve3SR2i8AmCnc="; # hash for bichon-frontend-x.y.z.drv
       cargoHash = "sha256-l11G3x7ZiInptez9KrGNf685eyxwjqePGbQiQxCkwNI="; # hash for bichon-x.y.z-vendor.drv
       supportedSystems = [
         "x86_64-linux"
